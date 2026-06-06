@@ -1,0 +1,100 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  list-style: none;
+}
+
+:root {
+  --color-primary: white;
+}
+
+html {
+  font-size: 62.5%;
+}
+body {
+  font-family: "Fira Sans", sans-serif;
+}
+
+/* credit card ui */
+
+.credit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: darkgray;
+  color: var(--color-primary);
+}
+
+.master {
+  width: 320px;
+  padding: 1.9rem;
+  background: fixed url(/image/bg.png);
+  border-radius: 25px;
+  box-shadow: 0 0 0 rgb(173, 81, 81);
+}
+
+.master__heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.master__heading .heading__chip img {
+  width: 60px;
+  height: auto;
+}
+
+.master__heading .heading__text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.master__heading .heading__text span {
+  font-size: 2rem;
+  margin-left: 0.8rem;
+}
+
+.master__heading .heading__text img {
+  width: 50px;
+  height: auto;
+}
+
+.master__number {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  margin-top: 2.5rem;
+  font-size: 2rem;
+}
+
+.master__number p {
+  font-size: 1.3rem;
+}
+
+.master__footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.master__footer .footer__name {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-top: 1.5rem;
+}
+
+.master__footer .footer__valid {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: start;
+  font-size: 1.1rem;
+}
